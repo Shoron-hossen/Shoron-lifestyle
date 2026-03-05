@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Novari</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="header">
+        <a href="index.html"><img src="img/logo.png" class="logo" alt="Novari"></a>
+        <div>
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li id="lg-bag"><a href="cart.html"><i class="fa fa-shopping-cart" aria-hidden="true"></i></a></li>
+                <li id="account"><a href="login.html"><i class="fa fa-user-circle" aria-hidden="true"></i></a></li>
+                <li><a href="#" id="theme-toggle"><i class="fa fa-moon-o" aria-hidden="true"></i></a></li>
+                <a href="#" id="close"><i class="fa fa-times" aria-hidden="true"></i></a>
+            </ul>
+        </div>
+        <div id="mobile">
+            <a href="cart.html"><i class="fa fa-shopping-cart" aria-hidden="true"></i></a>
+            <i id="bar" class="fa fa-outdent" aria-hidden="true"></i>
+        </div>
+    </section>
+
+    <section id="prodetails" class="section-p1">
+        <div class="single-pro-image">
+            <img src="img/products/f1.jpg" width="100%" id="MainImg" alt="" style="border-radius: 15px; margin-bottom: 10px;">
+            <div class="small-img-group">
+                <div class="small-img-col"><img src="img/products/f1.jpg" width="100%" class="small-img" alt=""></div>
+                <div class="small-img-col"><img src="img/products/f2.jpg" width="100%" class="small-img" alt=""></div>
+                <div class="small-img-col"><img src="img/products/f3.jpg" width="100%" class="small-img" alt=""></div>
+                <div class="small-img-col"><img src="img/products/f4.jpg" width="100%" class="small-img" alt=""></div>
+            </div>
+        </div>
+
+        <div class="single-pro-details">
+            <h6>Home / Men's Fashion / T-Shirt</h6>
+            <h4>Premium Cotton Astronaut Print T-Shirt</h4>
+            
+            <div class="pro-rating">
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star"></i>
+                <i class="fa fa-star-half-o"></i>
+                <span>(4.8/5 from 124 reviews)</span>
+            </div>
+
+            <h2>৳800</h2>
+            <div class="stock-status"><i class="fa fa-check-circle"></i> In Stock (25 available)</div>
+
+            <select>
+                <option disabled selected>Select Size</option>
+                <option>Small</option>
+                <option>Medium</option>
+                <option>Large</option>
+                <option>XL</option>
+                <option>XXL</option>
+            </select>
+            
+            <div style="display: flex; align-items: center; gap: 10px;">
+                <input type="number" value="1" min="1" max="10">
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn-buy" id="buyNowBtn">Buy Now</button>
+                <button class="btn-cart" onclick="addToCart(event)"><i class="fa fa-shopping-cart"></i> Add To Cart</button>
+            </div>
+
+            <h4>Product Description</h4>
+            <span>
+                The Novari Premium Cotton T-shirt is crafted from a substantial 6.0 oz. fabric constructed from 100% pure organic cotton. This classic-fit preshrunk jersey knit provides unmatched, breathable comfort with each wear. Featuring a taped neck and shoulder design, a seamless double-needle collar, and striking modern print technology. It offers durability and style in one ultimate head-turning package.
+            </span>
+        </div>
+    </section>
+
+    <div class="modal-overlay" id="paymentModal">
+        <div class="payment-modal">
+            <i class="fa fa-times close-modal" id="closeModal"></i>
+            <h3 style="color: var(--text-primary); margin-bottom: 5px; font-size: 24px;">Complete Purchase</h3>
+            <p style="font-size: 15px; color: var(--text-secondary); margin-bottom: 20px;">Total Amount to Pay: <strong style="color: var(--primary-color); font-size: 18px;">৳800</strong></p>
+            
+            <div class="payment-methods">
+                <button class="pay-btn">
+                    <img src="https://scripts.payter.com/wp-content/uploads/2021/08/bkash-logo-1.png" alt="" style="object-fit: cover; width: 30px;"> Pay with bKash
+                </button>
+                <button class="pay-btn">
+                    <img src="https://download.logo.wine/logo/Nagad/Nagad-Logo.wine.png" alt="" style="object-fit: cover; width: 45px; margin-left: -8px;"> Pay with Nagad
+                </button>
+                <button class="pay-btn">
+                    <i class="fa fa-credit-card" style="font-size: 20px; color: #4b6584; width: 30px;"></i> Credit / Debit Card
+                </button>
+                <button class="pay-btn">
+                    <i class="fa fa-truck" style="font-size: 20px; color: #20bf6b; width: 30px;"></i> Cash on Delivery
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <section id="products1" class="section-p1">
+        <h2>Featured Products</h2>
+        <p>Summer Collection New Modern Design</p>
+        <div class="pro-container">
+            <div class="pro" onclick="window.location.href='sproduct.html';">
+                <img src="img/Products/n1.jpg" alt="">
+                <div class="des">
+                    <span>adidas</span>
+                    <h5>Cartoon Astronaut T-shirt</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                    </div>
+                    <h4>৳800</h4>
+                </div>
+                <a href="#" class="cart"><i class="fa fa-shopping-cart"></i> </a>
+            </div>
+            <div class="pro" onclick="window.location.href='sproduct.html';">
+                <img src="img/Products/n2.jpg" alt="">
+                <div class="des">
+                    <span>adidas</span>
+                    <h5>Cartoon Astronaut T-shirt</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                    </div>
+                    <h4>৳800</h4>
+                </div>
+                <a href="#" class="cart"><i class="fa fa-shopping-cart"></i> </a>
+            </div>
+            <div class="pro" onclick="window.location.href='sproduct.html';">
+                <img src="img/Products/n3.jpg" alt="">
+                <div class="des">
+                    <span>adidas</span>
+                    <h5>Cartoon Astronaut T-shirt</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                    </div>
+                    <h4>৳800</h4>
+                </div>
+                <a href="#" class="cart"><i class="fa fa-shopping-cart"></i> </a>
+            </div>
+            <div class="pro" onclick="window.location.href='sproduct.html';">
+                <img src="img/Products/n4.jpg" alt="">
+                <div class="des">
+                    <span>adidas</span>
+                    <h5>Cartoon Astronaut T-shirt</h5>
+                    <div class="star">
+                        <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                    </div>
+                    <h4>৳800</h4>
+                </div>
+                <a href="#" class="cart"><i class="fa fa-shopping-cart"></i> </a>
+            </div>
+        </div>
+    </section>
+
+    <section id="newletter" class="section-p1 section-m1">
+        <div class="newtext">
+            <h4>Sign Up For newsletters</h4>
+            <p>Get E-mail updates about our latest shop and <span>special offers.</span></p>
+        </div>
+        <div class="form">
+            <input type="text" placeholder="Your email address">
+            <button class="normal">Sign Up</button>
+        </div>
+    </section>
+
+    <footer class="section-p1">
+        <div class="col">
+            <img class="logo" src="img/logo.png" alt="">
+            <h4>Contact</h4>
+            <p><strong>Address:</strong> Novari Group, Gulshan-1, Dhaka-1212, Bangladesh</p>
+            <p><strong>Phone:</strong> +880 1711223344 / +880 1911223344</p>
+            <p><strong>Hours:</strong> 10:00 - 22:00, Mon-Sat </p>
+            <div class="follow">
+                <h4>Follow us</h4>
+                <div class="icon">
+                    <i class="fa fa-facebook-square" aria-hidden="true"></i>
+                    <i class="fa fa-instagram" aria-hidden="true"></i>
+                    <i class="fa fa-twitter-square" aria-hidden="true"></i>
+                    <i class="fa fa-pinterest-p" aria-hidden="true"></i>
+                    <i class="fa fa-youtube-play" aria-hidden="true"></i>
+                </div>
+            </div>
+        </div>
+
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact us </a>
+        </div>
+
+        <div class="col">
+            <h4>My Account</h4>
+            <a href="#">Sign In</a>
+            <a href="#">View cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My order</a>
+            <a href="#"> Help </a>
+        </div>
+
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <div class="row">
+                <img src="img/pay/app.jpg" alt="">
+                <img src="img/pay/play.jpg" alt="">
+            </div>
+            <p>Secured Payment Gateways</p>
+            <img src="img/pay/pay.png" alt="">
+        </div>
+
+        <div class="copyright">
+            <p>© 2023, Shoron - Ecommerce Template </p>
+        </div>
+    </footer>
+
+    <script>
+        var MainImg = document.getElementById("MainImg");
+        var smallimg = document.getElementsByClassName("small-img");
+
+        smallimg[0].onclick = function () { MainImg.src = smallimg[0].src; }
+        smallimg[1].onclick = function () { MainImg.src = smallimg[1].src; }
+        smallimg[2].onclick = function () { MainImg.src = smallimg[2].src; }
+        smallimg[3].onclick = function () { MainImg.src = smallimg[3].src; }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>
